@@ -1,0 +1,213 @@
+/* ===========================
+   General Reset + Body
+=========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===========================
+   Header + Navbar
+=========================== */
+header {
+  background: linear-gradient(135deg, #004080, #0073e6);
+  color: white;
+  text-align: center;
+  padding: 20px 10px 40px;
+  position: relative;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+header img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin-bottom: 15px;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffcc00;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin: 10px 0;
+}
+
+header h3 {
+  margin: 5px 0;
+  font-weight: normal;
+}
+
+/* Balance */
+.Balance {
+  font-size: 1.2rem;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 8px 15px;
+  border-radius: 10px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.Balance span {
+  font-weight: bold;
+  color: #ffcc00;
+}
+
+/* ===========================
+   Main Sections
+=========================== */
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+/* Transfer Section */
+.transfer-section fieldset {
+  border: 2px solid #0073e6;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 30px;
+  background: white;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.transfer-section legend {
+  font-size: 1.2rem;
+  color: #004080;
+  padding: 0 8px;
+}
+
+.transfer-section label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+  color: #444;
+}
+
+.transfer-section input,
+.transfer-section textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: border 0.3s;
+}
+
+.transfer-section input:focus,
+.transfer-section textarea:focus {
+  border: 1px solid #0073e6;
+  outline: none;
+}
+
+.transfer-section button {
+  background: #0073e6;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.transfer-section button:hover {
+  background: #005bb5;
+}
+
+/* ===========================
+   Transaction History
+=========================== */
+.history-section {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.history-section h2 {
+  margin-bottom: 15px;
+  color: #004080;
+}
+
+.history-section table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.history-section th,
+.history-section td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.history-section th {
+  background: #0073e6;
+  color: white;
+}
+
+.history-section tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.history-section tr:hover {
+  background: #f1f7ff;
+}
+
+/* Status styling */
+.history-section td:last-child {
+  font-weight: bold;
+}
+
+.history-section td:last-child:contains("Successful") {
+  color: green;
+}
+
+.history-section td:last-child:contains("Failed") {
+  color: red;
+}
+
+/* ===========================
+   Footer
+=========================== */
+footer {
+  background: #004080;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}

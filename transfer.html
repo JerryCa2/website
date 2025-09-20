@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="EN">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Crystal Bank Website</title>
+        <link rel="stylesheet" href="main.css">
+    </head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="/">Home</a>
+                </li>
+                <li>
+                    <a href="transfer.html">Transfer money</a>
+                </li>
+                <li>
+                    <a href="loan.html">Loan</a>
+                </li>
+                <li>
+                    <a href="Me.html">Me</a>
+                </li>
+                <li>
+                    <a href="cards.html">Cards</a>
+                </li>
+            </ul>
+        </nav>
+    </header>  
+    <br>
+    <main>
+
+               <!--Account details-->
+       <section class="Account Details">
+       <h1>Transfer</h1>
+       <fieldset>
+        <legend>Account details</legend>
+        <p><strong>Balance</strong>$100,050.10</p>
+        <p><strong>Bank Name</strong>: Crystal Bank</p>
+        <p><strong>Account holder</strong>: Jerry</p>
+        <p><strong>Account type</strong>: Checking</p>
+        <p><strong>Account Number</strong>: 2442907891</p>
+        <p><strong>Branch</strong>: Texas</p>
+        <p><strong>Swift Code</strong>: ZT26FJP</p>
+       </fieldset> 
+       </section>
+
+        <!--transfer money-->
+        <section>
+            <fieldset>
+                <legend><strong>Transfer Money</strong></legend>
+            <label for="Bank Namee">Bank Name</label><br>
+            <input type="text" id="Bank Name" placeholder="Recipient Bank">
+            <br>
+            <label for="Account Name">Account Name</label><br>
+            <input type="text" id="Account Name" placeholder="Recipient Name">
+            <br>
+            <label for="Account No">Account No</label><br>
+            <input type="number" id="Account No" placeholder="Recipient AccountNo">
+            <br>
+            <label for="Amount">Amount</label><br>
+            <input type="number" id="Amount" placeholder="Enter Amount">
+            <br>
+            <label for="Message">Message</label><br>
+            <textarea name="Message" id="Message">Message</textarea>
+            <br>
+            <button onclick=" transfermoney">Send</button>
+            </fieldset>
+        </section>
+
+        <!--Transactions historys-->
+        
+        <section>
+            <fieldset>
+                <legend>Transactions historts</legend>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Amount</th>
+                            <th>Recipient Name</th>
+                            <th>Recipient Bank</th>
+                            <th>Recipient Acct</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>09/02/2025</td>
+                            <td>11:00am</td>
+                            <td>$2,040</td>
+                            <td>Charles</td>
+                            <td>Chase Bank</td>
+                            <td>1135247678</td>
+                            <td>Successful</td>
+                        </tr>
+                        <tr>
+                            <td>09/02/2025</td>
+                            <td>11:45am</td>
+                            <td>$4,850</td>
+                            <td>Charles</td>
+                            <td>Chase Bank</td>
+                            <td>1135247678</td>
+                            <td>Successful</td>
+                        </tr>
+                        <tr>
+                            <td>09/04/2025</td>
+                            <td>11:50am</td>
+                            <td>$4,850</td>
+                            <td>Billy</td>
+                            <td>Chase Bank</td>
+                            <td>2035247678</td>
+                            <td>Successful</td>
+                        </tr>
+                        <tr>
+                            <td>09/04/2025</td>
+                            <td>12:00pm</td>
+                            <td>$4,850</td>
+                            <td>Billy</td>
+                            <td>Chase Bank</td>
+                            <td>2035247678</td>
+                            <td>Unsuccessful</td>
+                        </tr>
+                        <tr>
+                            <td>09/04/2025</td>
+                            <td>12:30pm</td>
+                            <td>$4,850</td>
+                            <td>Billy</td>
+                            <td>Chase Bank</td>
+                            <td>2035247678</td>
+                            <td>Unsuccessful</td>
+                        </tr>
+                        <tr>
+                            <td>09/08/2025</td>
+                            <td>11:45am</td>
+                            <td>$4,850</td>
+                            <td>Mike</td>
+                            <td>Citi Bank</td>
+                            <td>1199847678</td>
+                            <td>Successful</td>
+                        </tr>
+                        <tr>
+                            <td>09/08/2025</td>
+                            <td>11:58am</td>
+                            <td>$400</td>
+                            <td>Grace</td>
+                            <td>Citi Bank</td>
+                            <td>1003247678</td>
+                            <td>Successful</td>
+                        </tr>
+                        <tr>
+                            <td>09/16/2025</td>
+                            <td>09:00am</td>
+                            <td>$40,000</td>
+                            <td>Tony</td>
+                            <td>Well's fargo Bank</td>
+                            <td>1135220078</td>
+                            <td>Successful</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </fieldset>
+        </section>
+
+    </main> 
+</body>
+</html>
